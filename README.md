@@ -67,7 +67,7 @@ DS3001-Project/
 │   ├── README.md
 │   ├── Pre_Clean_EDA.ipynb
 │   ├── Post_Clean_EDA_(1).ipynb
-│   ├── data_clean.py
+│   ├── data_clean.ipynb
 │   └── merge_datasets.ipynb
 ├── analysis/
 │   ├── README.md
@@ -82,7 +82,7 @@ DS3001-Project/
 
 ### Notebooks and Data Processing (notebooks/)
 - merge_datasets.ipynb: Imports and combines the original NBA datasets into a single merged dataset using player information and season statistics.
-- data_clean.py: Cleans and preprocesses the merged dataset, handles duplicate player records, combines regular-season and playoff statistics, calculates derived statistical features, and produces the final cleaned dataset.
+- data_clean.ipynb: Cleans and preprocesses the merged dataset, handles duplicate player records, combines regular-season and playoff statistics, calculates derived statistical features, and produces the final cleaned dataset.
 - Pre_Clean_EDA.ipynb: Performs exploratory data analysis on the original merged dataset before cleaning. Used to examine the initial data and identify potential preprocessing concerns.
 - Post_Clean_EDA_(1).ipynb: Performs exploratory data analysis on the cleaned dataset, examining statistical distributions and relationships between player performance variables.
 - README.md: Provides documentation for the project's notebooks and data processing scripts.
